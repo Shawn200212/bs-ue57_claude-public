@@ -1,8 +1,8 @@
 {
-  "checked_on": "2026-11-11",
+  "checked_on": "2026-11-28",
   "platform": "claude",
   "core": "bs-ue57_claude",
-  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "behavior_scope": "Skill validator, package audit and isolated installation; the change since 1.1.0 is one routing boundary in the body (Unreadable gameplay design goes to unreadable-play-director); no native Claude model, live editor or engine certification",
   "source_sha256": {
     "bs-ue57": "84bdae77c7847a68ecc0d25934638b81ffbdbdfd079d0251f35052f9c0a9cce7"
   }
